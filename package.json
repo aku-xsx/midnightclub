@@ -1,0 +1,30 @@
+{
+  "name": "diecast-store",
+  "version": "1.0.0",
+  "description": "Modern Diecast Model E-Commerce Website with Carousel and Animations",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "start:node": "npx serve",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "echo 'Deploy to GitHub Pages using git push'"
+  },
+  "keywords": [
+    "diecast",
+    "models",
+    "e-commerce",
+    "responsive",
+    "carousel",
+    "animations"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/diecast-store"
+  },
+  "homepage": "https://yourusername.github.io/diecast-store",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
