@@ -13,10 +13,10 @@
     "dexie": "^4.4.7",
     "framer-motion": "^15.0.4",
     "lucide-react": "^1.97.0",
-    "next": "14.2.35",
+    "next": "^15.5.31",
     "next-pwa": "^5.6.0",
-    "react": "^18",
-    "react-dom": "^18",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "uuid": "^14.0.3"
   },
   "devDependencies": {
