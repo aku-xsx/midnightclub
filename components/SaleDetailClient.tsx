@@ -110,7 +110,7 @@ export default function SaleDetailPage() {
   const inputStyle: React.CSSProperties = { background: '#1C1C1E', border: '0.5px solid rgba(255,255,255,0.08)' };
 
   return (
-    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F' }}>
+    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F', paddingBottom: 'calc(90px + env(safe-area-inset-bottom, 0px))' }}>
       <PageHeader
         title={sale.fullName || 'Satış Detayı'}
         subtitle={sale.phone || sale.locId || ''}

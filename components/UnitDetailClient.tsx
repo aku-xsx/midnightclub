@@ -164,7 +164,7 @@ export default function UnitDetailPage() {
   if (!unit) return null;
 
   return (
-    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F' }}>
+    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F', paddingBottom: 'calc(90px + env(safe-area-inset-bottom, 0px))' }}>
       <PageHeader
         title={`Daire ${unit.unitNumber}`}
         subtitle={unit.customerName || 'Müşteri bilgisi yok'}
