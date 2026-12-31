@@ -65,7 +65,7 @@ export default function NewBuildingPage() {
   }
 
   return (
-    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F', paddingBottom: 'calc(90px + env(safe-area-inset-bottom, 0px))' }}>
+    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F', paddingBottom: 'calc(120px + env(safe-area-inset-bottom, 0px))' }}>
       <PageHeader
         title="Yeni Bina"
         showBack

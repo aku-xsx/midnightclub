@@ -108,7 +108,7 @@ export default function RadarPage() {
   ];
 
   return (
-    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F', paddingBottom: 'calc(90px + env(safe-area-inset-bottom, 0px))' }}>
+    <div className="max-w-lg mx-auto min-h-screen" style={{ background: '#090B0F', paddingBottom: 'calc(120px + env(safe-area-inset-bottom, 0px))' }}>
       <PageHeader
         title="Fırsat Radarı"
         subtitle="Taahhüdü 90 gün içinde bitenler"

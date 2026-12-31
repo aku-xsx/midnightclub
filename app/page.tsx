@@ -95,7 +95,7 @@ export default function HomePage() {
         maxWidth: '430px',
         margin: '0 auto',
         /* Bottom padding = nav height + safe area so last card scrolls fully visible */
-        paddingBottom: 'calc(90px + env(safe-area-inset-bottom, 0px))',
+        paddingBottom: 'calc(120px + env(safe-area-inset-bottom, 0px))',
       }}
     >
       {/* ── Hero header ── */}
